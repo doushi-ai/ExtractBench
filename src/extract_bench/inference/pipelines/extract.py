@@ -647,6 +647,28 @@ def register_extract_pipelines(register_fn) -> None:  # type: ignore[no-untyped-
         )
     )
 
+    # Doushi.ai Document Extract API (/v1/extract with word/page bounding-box grounding).
+    register_fn(
+        _pipeline_spec(
+            pipeline_name="doushi_extract_fast",
+            provider_name="doushi_extract",
+            config={
+                "mode": "fast",
+                "price_per_page_usd": 0.005,
+            },
+        )
+    )
+    register_fn(
+        _pipeline_spec(
+            pipeline_name="doushi_extract_accurate",
+            provider_name="doushi_extract",
+            config={
+                "mode": "accurate",
+                "price_per_page_usd": 0.01,
+            },
+        )
+    )
+
     # PageIndex Page Extract (REST API: a job started with the PDF, then polled), one pipeline per tier.
     for _tier in ("standard", "pro"):
         register_fn(

@@ -22,6 +22,7 @@ _PROVIDER_MODULES = [
     "datalab",
     "deepseek_extract",
     "deepseek_oneshot_extract",
+    "doushi",
     "extend",
     "extend_operator",
     "gemini_direct",

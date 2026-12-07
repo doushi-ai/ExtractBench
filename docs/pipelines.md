@@ -58,6 +58,7 @@ uv run extract-bench run <pipeline_name>
 | `datalab_extract_fast` | Datalab Fast | Fast extraction with source citations; a separate, free confidence step runs afterward |
 | `datalab_extract_balanced` | Datalab Balanced | Balanced extraction with source citations and inline field verification |
 | `datalab_extract_accurate` | Datalab Accurate | Accurate extraction with source citations and inline field verification |
+| `doushi_extract_fast` / `doushi_extract_accurate` | Doushi.ai | Schema-guided PDF extraction via `/v1/extract` with word-level and page-level bounding-box citations (`DOUSHI_API_KEY`) |
 | `pulse_schema_non_effort` / `pulse_schema_effort` | Pulse | Pulse Ultra 2, WLBB enabled, then `/schema` with effort off/on (`PULSE_API_KEY`) |
 | `lift_extract` | Self-hosted lift SDK | requires `LIFT_ENDPOINT_URL` |
 | `qwen3_6_35b_a3b_fp8_vllm_extract_oneshot_structured_output_file` | Self-hosted vLLM | Qwen3.6-35B-A3B-FP8, json_object mode; requires `QWEN35_SERVER_URL` |
